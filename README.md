@@ -1,5 +1,5 @@
-> [!CAUTION]
-> v1.5.0よりマウス入力及びドックモードでのプレイが必須です。もしこれらを利用出来ない場合はプロコン入力だけで完結できる[v1.4.0](https://github.com/HINATIR/LunarSE-v2/releases/tag/1.4.0)を利用してください。
+> [!NOTE]
+> v1.8.0よりプロコン入力によるUI操作を可能にしました(NBT Editorを覗く)
 
 - [コマンドのやり方](./Commands.md)
 - [ワールドエディットの使い方](./WorldEdit.md)
